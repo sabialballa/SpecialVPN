@@ -1,48 +1,44 @@
 # Special VPN
 
-کلاینت اندروید و ویندوز با تم مشکی و طلایی، فارسی راست‌به‌چپ و انگلیسی.
+A Kotlin Android client and a C# desktop client for VPN profiles and subscriptions.
 
-**Xray · OpenVPN · Cisco-compatible · WireGuard · L2TP/IPsec (PSK)**
+کلاینت اندروید و ویندوز برای اتصال با کانفیگ شخصی یا اشتراک ارائه‌دهندهٔ VPN. هر دو نسخه رابط فارسی راست‌به‌چپ و انگلیسی دارند و از Xray، OpenVPN، Cisco/OpenConnect، WireGuard و L2TP/IPsec با کلید اشتراکی پشتیبانی می‌کنند.
 
-[دانلود APK نسخهٔ ۱.۷.۰](https://github.com/sabialballa/SpecialVPN/releases/download/v1.7.0/SpecialVPN-1.7.0-universal-release.apk) · [آخرین ریلیز](https://github.com/sabialballa/SpecialVPN/releases/latest) · [گزارش مشکل](https://github.com/sabialballa/SpecialVPN/issues) · [تلگرام](https://t.me/iSpeedTopVPN)
+## دانلود نسخهٔ پایدار
 
-[دانلود نصب ویندوز ۱.۷.۰](https://github.com/sabialballa/SpecialVPN/releases/download/v1.7.0/SpecialVPN-Windows-1.7.0-x64-Setup.exe) · [سورس ویندوز](https://github.com/sabialballa/SpecialVPN/releases/download/v1.7.0/SpecialVPN-Windows-1.7.0-source.zip)
+| سیستم‌عامل | نیازمندی | نصب نسخهٔ ۲.۰.۰ | جزئیات و تأیید فایل |
+| --- | --- | --- | --- |
+| ویندوز | Windows 10 یا 11، معماری x64، ‎.NET Framework 4.8 | [دانلود نصب‌کنندهٔ x64](https://github.com/sabialballa/SpecialVPN/releases/download/windows-v2.0.0/SpecialVPN-Windows-2.0.0-x64-Setup.exe) | [یادداشت انتشار](https://github.com/sabialballa/SpecialVPN/releases/tag/windows-v2.0.0) · [SHA-256](https://github.com/sabialballa/SpecialVPN/releases/download/windows-v2.0.0/SHA256SUMS-Windows-2.0.0.txt) |
+| اندروید | Android 7.0 یا جدیدتر | [دانلود APK امضاشدهٔ یونیورسال](https://github.com/sabialballa/SpecialVPN/releases/download/v2.0.0/SpecialVPN-2.0.0-universal-release.apk) | [یادداشت انتشار](https://github.com/sabialballa/SpecialVPN/releases/tag/v2.0.0) · [SHA-256](https://github.com/sabialballa/SpecialVPN/releases/download/v2.0.0/SHA256SUMS-2.0.0.txt) |
 
-ویندوز ۱۰/۱۱ نسخهٔ ۶۴ بیتی؛ نصب و اجرا با تأیید مدیر. برای ارتقای نسخه‌های ویندوز ۰.۲.۶۴ تا ۰.۲.۶۸، ریلیز سازگاری `windows-v1.7.0` نیز وجود دارد.
+نسخهٔ ۲.۰.۰ حداقل نسخهٔ پشتیبانی‌شده در هر دو پلتفرم است. کلاینت‌های مجهز به به‌روزرسانی اجباری، پس از بررسی انتشار، نصب نسخهٔ جدید را برای ادامهٔ اتصال درخواست می‌کنند. برای ارتقا می‌توانید فایل رسمی را روی نسخهٔ قبلی نصب کنید. اشتراک‌ها و پروفایل‌های ذخیره‌شده حفظ می‌شوند.
 
-## امکانات
+## شروع کار
 
-- افزودن کانفیگ و اشتراک با لینک، فایل، کلیپ‌بورد و QR
-- آپدیت خودکار اشتراک، تست Real Delay و نمایش پرچم کشور خروجی
-- اتصال مستقیم با لمس کارت سرور و دکمهٔ گرد اتصال/قطع در تب سرورها
-- نمایش IP خروجی، مدت اتصال، ترافیک، سهمیه و نمودار مصرف ارائه‌دهنده‌های سازگار
-- دریافت پروفایل‌های OpenVPN، Cisco، WireGuard و L2TP از اشتراک سازگار
-- مسیریابی ایران برای Xray، OpenVPN و Cisco؛ انتخاب دامنه، IP یا هر دو و آپدیت قوانین
-- حالت روز و شب و بررسی آپدیت‌های معمولی یا اجباری برنامه
+1. در **اشتراک‌ها** لینک HTTPS ارائه‌دهنده را اضافه کنید. اگر فقط یک کانفیگ دارید، در **سرورها** گزینهٔ افزودن را بزنید.
+2. اشتراک و سرور را انتخاب کنید. برای Xray، **Test latency** تأخیر واقعی را اندازه می‌گیرد و **Fastest** سرورها را بر اساس نتیجه مرتب می‌کند.
+3. اتصال را برقرار کنید. صفحهٔ خانه IP خروجی، زمان اتصال و حجم ارسال و دریافت را نشان می‌دهد. نمایش سهمیه، سابقهٔ مصرف و تعداد دستگاه‌ها به داده‌های پنل اشتراک بستگی دارد.
 
-## نصب و آپدیت
+در **مسیریابی** می‌توانید عبور مستقیم مقصدهای ایران را بر پایهٔ دامنه، محدودهٔ IP یا هر دو تنظیم کنید. در نسخهٔ ویندوز، بررسی نسخهٔ برنامه و به‌روزرسانی موتورهای Xray، sing-box و WireGuard به‌صورت جداگانه در **تنظیمات** در دسترس است.
 
-اندروید **۷ به بالا**؛ فایل **universal-release.apk** را نصب کنید. برنامه سرور آماده ندارد؛ اشتراک یا کانفیگ خودتان را اضافه کنید. نسخهٔ Debug برای نصب عادی لازم نیست.
+## افزودن اشتراک از مرورگر
 
-نسخهٔ **۱.۷.۰** به‌عنوان آپدیت مهم منتشر شده است. اجبار فقط در نسخه‌هایی عمل می‌کند که از سیاست حداقل نسخه پشتیبانی دارند؛ نسخه‌های قدیمیِ فاقد این قابلیت را نمی‌توان از راه دور مجبور به ارتقا کرد. نصب با تأیید اندروید انجام می‌شود.
+هر دو کلاینت این دو قالب را باز می‌کنند. آدرس کامل HTTPS را یک بار URL-encode کنید و در پارامتر `url` قرار دهید.
 
-## افزودن مستقیم اشتراک
+| نوع اشتراک | نمونه با دامنهٔ آزمایشی |
+| --- | --- |
+| Xray | `specialvpn://install-sub?url=https%3A%2F%2Fexample.org%2Fsub%2Fdemo` |
+| OpenVPN، Cisco، WireGuard و L2TP | `specialvpn://import-sub?url=https%3A%2F%2Fexample.org%2Fsub%2Fdemo` |
 
-لینک یکسان برای اندروید و ویندوز؛ آدرس کامل HTTPS ساب را یک‌بار URL-encode کنید:
+## توسعه و ساخت
 
-- Xray: `specialvpn://install-sub?url=ENCODED_HTTPS_URL`
-- OpenVPN/Cisco/WireGuard/L2TP: `specialvpn://import-sub?url=ENCODED_HTTPS_URL`
+برای بازسازی هر نسخه، آرشیو سورس همان پلتفرم را از انتشارش بگیرید. این آرشیوها ورودی‌های ساخت مربوط به همان فایل نصبی را مشخص می‌کنند.
 
-واردکردن ساب اتصال VPN را خودکار شروع نمی‌کند. مرورگر یا سیستم‌عامل ممکن است برای بازکردن برنامه تأیید بخواهد.
+| پلتفرم | سورس متناظر ۲.۰.۰ | محیط و نقطهٔ شروع |
+| --- | --- | --- |
+| ویندوز | [سورس Windows](https://github.com/sabialballa/SpecialVPN/releases/download/windows-v2.0.0/SpecialVPN-Windows-2.0.0-source.zip) | C# و WPF روی ‎.NET Framework 4.8. از پوشهٔ اصلی سورس، `scripts/fetch-engines.ps1` و سپس `scripts/build.ps1` را اجرا کنید. تست‌ها با `scripts/test.ps1` اجرا می‌شوند. |
+| اندروید | [سورس Android](https://github.com/sabialballa/SpecialVPN/releases/download/v2.0.0/SpecialVPN-2.0.0-source.zip) | Kotlin و Gradle با JDK 21 و Android SDK 37. از پوشهٔ `V2rayNG`، دستور `.\gradlew.bat :app:assembleFdroidDebug` را برای ساخت محلی اجرا کنید. |
 
-## سورس و مجوز
+برای گزارش مشکل، پلتفرم، نسخهٔ برنامه، نوع اتصال و مراحل بازتولید را بنویسید. لینک اشتراک، کانفیگ و مشخصات ورود را پیش از ارسال از گزارش حذف کنید. [گزارش مشکل](https://github.com/sabialballa/SpecialVPN/issues) · [کانال تلگرام](https://t.me/iSpeedTopVPN)
 
-[سورس کاملِ متناظر ۱.۷.۰](https://github.com/sabialballa/SpecialVPN/releases/download/v1.7.0/SpecialVPN-1.7.0-source.zip) · [هش فایل‌ها](https://github.com/sabialballa/SpecialVPN/releases/download/v1.7.0/SHA256SUMS-1.7.0.txt) · [جزئیات ریلیز](https://github.com/sabialballa/SpecialVPN/releases/tag/v1.7.0)
-
-برای ساخت APK نسخهٔ ۱.۷.۰، **ZIP سورس پیوست ریلیز** را بگیرید؛ آرشیو خودکار Source code گیت‌هاب جایگزین آن نیست. راهنمای ساخت، موتورهای اتصال و گزارش بررسی‌ها داخل همان فایل قرار دارند.
-
-فورک اصلاح‌شدهٔ [v2rayNG 2.3.14](https://github.com/2dust/v2rayNG/tree/2.3.14)، با حفظ حقوق مؤلفان اصلی و مجوز [GPL-3.0](LICENSE). مجوزهای وابستگی‌ها همراه سورس هستند. این برنامه محصول رسمی Cisco نیست.
-
----
-
-**Special VPN** is an Android 7+ client with Persian/English support and Xray, OpenVPN, Cisco-compatible, WireGuard and L2TP/IPsec connections. Bring your own configuration. Download the signed Release APK above; use the attached full source ZIP to build version 1.7.0. Older clients without mandatory-update support cannot be forced to upgrade remotely.
+کد برنامه با مجوز **GPL-3.0** منتشر می‌شود. کلاینت اندروید بر پایهٔ v2rayNG ساخته شده و کلاینت ویندوز پیاده‌سازی مستقل WPF دارد. مجوز و اعتبار مؤلفان وابستگی‌ها همراه سورس هر پلتفرم است. [مجوز پروژه](LICENSE) · [اطلاعات فورک](FORK-NOTICE.md) · [v2rayNG 2.3.14](https://github.com/2dust/v2rayNG/tree/2.3.14)
